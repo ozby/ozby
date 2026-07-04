@@ -23,14 +23,16 @@ I build software products, cloud platforms, infrastructure, and developer tools 
 - **15M+ users** reached at ResearchGate
 - Built **Emilyn**, a **#1 MS app** used by **60k+ patients**
 - Currently working across **CTO**, **DevOps/platform**, **product**, and **LLM infrastructure** for AI-first companies
-- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Kubernetes**, **Terraform**, **Pulumi**, and production IaC
+- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Kubernetes**, **Terraform**, **Pulumi**, networking/VPNs, and production IaC
 - I care about infrastructure that shortens the loop: reproducible dev environments, Tilt-powered local clusters, and ephemeral test clusters that make CI feel real
+- I design for boring reliability: clear network boundaries, secure connectivity, high availability, and systems that can scale without heroics
 
 ## What I like building
 
 ```txt
-platform engineering      /  LLM infrastructure     /  developer tooling
-AWS · GCP · Cloudflare     /  Kubernetes             /  Terraform · Pulumi
+platform engineering      /  LLM infrastructure      /  developer tooling
+AWS · GCP · Cloudflare     /  Kubernetes              /  Terraform · Pulumi
+networking · VPNs          /  high availability       /  scalable systems
 Tilt dev environments      /  ephemeral test clusters /  fast feedback loops
 ```
 
@@ -65,7 +67,7 @@ Tilt dev environments      /  ephemeral test clusters /  fast feedback loops
 
 <div align="center">
 
-If you're building early-stage AI infrastructure, agent workflows, cloud platforms, Kubernetes delivery systems, or serious IaC, say hi.
+If you're building early-stage AI infrastructure, agent workflows, cloud platforms, Kubernetes delivery systems, reliable networks, or serious IaC, say hi.
 
 **[ozby.dev](https://ozby.dev)** · **[LinkedIn](https://linkedin.com/in/ozberk-ercin)**
 
