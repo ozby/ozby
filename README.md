@@ -17,18 +17,19 @@ From Geocities at 10 to agent harnesses in 2026 — these days I build LLM infra
 
 ## `$ whoami`
 
-I build software products, infrastructure, and developer tools with a bias toward shipping.
+I build software products, cloud platforms, infrastructure, and developer tools with a bias toward shipping.
 
 - **25 years** writing code
 - **15M+ users** reached at ResearchGate
 - Built **Emilyn**, a **#1 MS app** used by **60k+ patients**
-- Currently working across **CTO**, **DevOps**, **product**, and **LLM infrastructure** for AI-first companies
+- Currently working across **CTO**, **DevOps/platform**, **product**, and **LLM infrastructure** for AI-first companies
+- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Terraform**, **Pulumi**, and production IaC
 
 ## What I like building
 
 ```txt
 platform engineering  /  LLM infrastructure  /  developer tooling
-Cloudflare Workers    /  TypeScript           /  production systems
+AWS · GCP · Cloudflare /  Terraform · Pulumi   /  production systems
 agent harnesses       /  infra-as-code        /  fast feedback loops
 ```
 
@@ -36,8 +37,8 @@ agent harnesses       /  infra-as-code        /  fast feedback loops
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [`webpresso/agent-kit`](https://github.com/webpresso/agent-kit) | CLI tooling for AI-assisted development: blueprints, audits, hooks, memory, worktrees, secrets, and evidence gates. | TypeScript · Node.js · Cloudflare Workers · Vitest |
-| [`ozby/ingest-lens`](https://github.com/ozby/ingest-lens) | Production reference app for exercising agent-kit against real infrastructure. | TypeScript · React Router · Hono · Cloudflare Workers · Pulumi · Neon |
+| [`webpresso/agent-kit`](https://github.com/webpresso/agent-kit) | CLI tooling for AI-assisted development: blueprints, audits, hooks, memory, worktrees, secrets, and evidence gates. | TypeScript · Node.js · Cloud platforms · Vitest |
+| [`ozby/ingest-lens`](https://github.com/ozby/ingest-lens) | Production reference app for exercising agent-kit against real infrastructure. | TypeScript · React Router · Hono · Cloudflare Workers · Pulumi · Neon · IaC |
 | [`ozby/edge-matte`](https://github.com/ozby/edge-matte) | Image background removal at the CDN edge, using Cloudflare-native transforms instead of a third-party API. | TypeScript · Cloudflare Workers · Hono · BiRefNet · Pulumi |
 
 ## Pinned on GitHub
@@ -62,7 +63,7 @@ agent harnesses       /  infra-as-code        /  fast feedback loops
 
 <div align="center">
 
-If you're building early-stage AI infrastructure, agent workflows, or Cloudflare-native systems, say hi.
+If you're building early-stage AI infrastructure, agent workflows, cloud platforms, or serious IaC, say hi.
 
 **[ozby.dev](https://ozby.dev)** · **[LinkedIn](https://linkedin.com/in/ozberk-ercin)**
 
