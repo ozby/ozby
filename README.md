@@ -23,14 +23,15 @@ I build software products, cloud platforms, infrastructure, and developer tools 
 - **15M+ users** reached at ResearchGate
 - Built **Emilyn**, a **#1 MS app** used by **60k+ patients**
 - Currently working across **CTO**, **DevOps/platform**, **product**, and **LLM infrastructure** for AI-first companies
-- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Terraform**, **Pulumi**, and production IaC
+- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Kubernetes**, **Terraform**, **Pulumi**, and production IaC
+- I care about infrastructure that shortens the loop: reproducible dev environments, Tilt-powered local clusters, and ephemeral test clusters that make CI feel real
 
 ## What I like building
 
 ```txt
-platform engineering  /  LLM infrastructure  /  developer tooling
-AWS · GCP · Cloudflare /  Terraform · Pulumi   /  production systems
-agent harnesses       /  infra-as-code        /  fast feedback loops
+platform engineering      /  LLM infrastructure     /  developer tooling
+AWS · GCP · Cloudflare     /  Kubernetes             /  Terraform · Pulumi
+Tilt dev environments      /  ephemeral test clusters /  fast feedback loops
 ```
 
 ## Selected work
@@ -38,12 +39,13 @@ agent harnesses       /  infra-as-code        /  fast feedback loops
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [`webpresso/agent-kit`](https://github.com/webpresso/agent-kit) | CLI tooling for AI-assisted development: blueprints, audits, hooks, memory, worktrees, secrets, and evidence gates. | TypeScript · Node.js · Cloud platforms · Vitest |
-| [`ozby/ingest-lens`](https://github.com/ozby/ingest-lens) | Production reference app for exercising agent-kit against real infrastructure. | TypeScript · React Router · Hono · Cloudflare Workers · Pulumi · Neon · IaC |
+| [`ozby/node-k8s-github-rankings`](https://github.com/ozby/node-k8s-github-rankings) | GitHub rankings fetcher with a Kubernetes-first development loop using Tilt. | Node.js · NestJS · Kubernetes · Tilt |
+| [`ozby/ingest-lens`](https://github.com/ozby/ingest-lens) | Production reference app for exercising agent-kit against real infrastructure and short-lived preview/test environments. | TypeScript · React Router · Hono · Cloudflare Workers · Pulumi · Neon · IaC |
 | [`ozby/edge-matte`](https://github.com/ozby/edge-matte) | Image background removal at the CDN edge, using Cloudflare-native transforms instead of a third-party API. | TypeScript · Cloudflare Workers · Hono · BiRefNet · Pulumi |
 
 ## Pinned on GitHub
 
-- [`ozby/node-k8s-github-rankings`](https://github.com/ozby/node-k8s-github-rankings) — GitHub rankings fetcher with Node/NestJS and Kubernetes dev environment using Tilt.
+- [`ozby/node-k8s-github-rankings`](https://github.com/ozby/node-k8s-github-rankings) — GitHub rankings fetcher with Node/NestJS, Kubernetes, and a Tilt-powered development environment.
 - [`ozby/ingest-lens`](https://github.com/ozby/ingest-lens) — self-healing pub/sub and Cloudflare-native reference application.
 - [`ozby/edge-matte`](https://github.com/ozby/edge-matte) — Cloudflare-native TypeScript image matting pipeline.
 - [`ozby/cloudflare-utils`](https://github.com/ozby/cloudflare-utils) — reusable Cloudflare utilities.
@@ -63,7 +65,7 @@ agent harnesses       /  infra-as-code        /  fast feedback loops
 
 <div align="center">
 
-If you're building early-stage AI infrastructure, agent workflows, cloud platforms, or serious IaC, say hi.
+If you're building early-stage AI infrastructure, agent workflows, cloud platforms, Kubernetes delivery systems, or serious IaC, say hi.
 
 **[ozby.dev](https://ozby.dev)** · **[LinkedIn](https://linkedin.com/in/ozberk-ercin)**
 
