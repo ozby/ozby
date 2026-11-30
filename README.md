@@ -22,8 +22,4 @@ I build software products, cloud platforms, infrastructure, and developer tools 
 - **25 years** writing code
 - **15M+ users** reached at ResearchGate
 - Built **Emilyn**, a **#1 MS app** used by **60k+ patients**
-- Currently working across **CTO**, **DevOps/platform**, **product**, and **LLM infrastructure** for AI-first companies
-- Deep experience across **AWS**, **GCP**, **Cloudflare**, **Kubernetes**, **Terraform**, **Pulumi**, networking/VPNs, and production IaC
-- I care about infrastructure that shortens the loop: reproducible dev environments, Tilt-powered local clusters, and ephemeral test clusters that make CI feel real
-- I design for boring reliability: clear network boundaries, secure connectivity, high availability, and systems that can scale without heroics
 
