@@ -2,7 +2,7 @@
 
 # Hi, I'm Özberk Erçin 👋
 
-### Software engineer — est. 2001 · Berlin
+### Software engineer — Berlin
 
 Founding engineer ×2, former Head of Engineering, hypergrowth survivor.  
 From Geocities in 1999 to agent harnesses in 2026 — these days I build LLM infrastructure for early-stage AI startups.
